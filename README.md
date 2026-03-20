@@ -1,7 +1,7 @@
-# SmartCart - Full Stack E-Commerce App
+# SmartCart - E-Commerce App
 
 ## Overview
-SmartCart is a full-stack e-commerce web application built using React and Node.js. It allows users to browse products, view details, manage cart, and checkout.
+SmartCart is a e-commerce web application built using React and Node.js. It allows users to browse products, view details, manage cart, and checkout.
 
 ---
 
